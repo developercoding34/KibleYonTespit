@@ -1,0 +1,34 @@
+*.iml
+.gradle
+/local.properties
+local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.idea/
+.DS_Store
+Thumbs.db
+/build
+build/
+app/build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+
+# SPARC AI assistant config files
+.roo/
+.roomodes
+
+# Keystore files
+*.jks
+*.keystore
+
+# Profiling
+*.hprof
+
+# Gradle wrapper jar (optional)
+gradle/wrapper/gradle-wrapper.jar

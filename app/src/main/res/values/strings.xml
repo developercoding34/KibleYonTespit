@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Kıble Yönü</string>
+
+    <!-- Compass screen labels -->
+    <string name="waiting_for_location">Konum bekleniyor…</string>
+    <string name="at_kaaba_message">Kabe\'desiniz! 🕋</string>
+    <string name="qibla_direction_format">Kıble: %1$d°</string>
+    <string name="distance_km_format">Kabe\'ye mesafe: %1$s km</string>
+    <string name="distance_m_format">Kabe\'ye mesafe: %1$d m</string>
+
+    <!-- Warnings -->
+    <string name="calibration_needed">⚠ Sensör kalibrasyonu gerekiyor — cihazı 8 şeklinde hareket ettirin</string>
+
+    <!-- Errors -->
+    <string name="error_location_permission_denied">Konum izni reddedildi. Kıble yönü hesaplanamaz.</string>
+    <string name="error_sensor_unavailable">Pusula sensörü bu cihazda kullanılamıyor.</string>
+
+    <!-- Permission rationale dialog -->
+    <string name="permission_rationale_title">Konum İzni Gerekli</string>
+    <string name="permission_rationale_message">Kıble yönünü hesaplamak için konumunuza ihtiyaç duyulmaktadır. Konum bilginiz yalnızca cihazınızda işlenir; hiçbir sunucuya gönderilmez.</string>
+    <string name="permission_rationale_ok">İzin Ver</string>
+    <string name="permission_rationale_cancel">İptal</string>
+</resources>
